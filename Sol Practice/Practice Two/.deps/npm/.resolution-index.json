@@ -1,0 +1,10 @@
+{
+  "SimpleStorage.sol": {
+    "__sources__": {
+      "SimpleStorage.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.7;\r\n\r\ncontract SimpleStorage{\r\n    uint256 favoriteNumber;\r\n\r\n    People public person = People({favoriteNumber: 2, name: \"collins\"});\r\n\r\n    mapping(string => uint256) public nameToFavoriteNumber;\r\n\r\n    People[] public people;\r\n\r\n    struct People {\r\n        uint256 favoriteNumber;\r\n        string name;\r\n    }\r\n\r\n    function store(uint256 _favouriteNumber) public {\r\n        favoriteNumber = _favouriteNumber;\r\n    }\r\n\r\n    function retrieve() public view returns(uint256 ){\r\n        return favoriteNumber;\r\n    }\r\n\r\n    function add() public pure returns(uint256){\r\n        return (1 + 1);\r\n    }\r\n\r\n    function addPerson(string memory _name, uint256 _favoriteNumber) public {\r\n        people.push(People(_favoriteNumber, _name));\r\n        nameToFavoriteNumber[_name] = _favoriteNumber;\r\n    }\r\n\r\n}\r\n\r\n\r\n\r\n// 0xd9145CCE52D386f254917e481eB44e9943F39138",
+        "file": "SimpleStorage.sol"
+      }
+    }
+  }
+}

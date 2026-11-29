@@ -1,0 +1,10 @@
+{
+  "Contracts/SimpleStorage.sol": {
+    "__sources__": {
+      "Contracts/SimpleStorage.sol": {
+        "content": "// SPDX-License-Identifier: SEE LICENSE IN LICENSE\r\npragma solidity ^0.8.7;",
+        "file": "Contracts/SimpleStorage.sol"
+      }
+    }
+  }
+}
