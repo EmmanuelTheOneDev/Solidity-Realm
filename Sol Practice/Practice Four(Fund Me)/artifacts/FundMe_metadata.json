@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contract/FundMe.sol": "FundMe"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contract/FundMe.sol": {
+			"keccak256": "0x1086f510abb53fa86af1554d8b2e2fe68ee05e2478cf0ebfdec1b3ce5d59fbc5",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://143477f4e1efce404951f68af9f0da90bf58639111816e652b45661a02fc536a",
+				"dweb:/ipfs/QmdkUc4PSPcw6LnuHBEtnyJvwF5tQqVu7buLnPAsnAAyAJ"
+			]
+		}
+	},
+	"version": 1
+}

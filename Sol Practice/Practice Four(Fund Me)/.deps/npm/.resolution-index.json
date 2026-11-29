@@ -1,0 +1,10 @@
+{
+  "contract/FundMe.sol": {
+    "__sources__": {
+      "contract/FundMe.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8;\r\n\r\n//Get Funds\r\n//Withdraw Funds \r\n//Set a minimum funding value in USD\r\n\r\ncontract FundMe{\r\n    \r\n}",
+        "file": "contract/FundMe.sol"
+      }
+    }
+  }
+}
